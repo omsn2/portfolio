@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Omkar Naganasura - Resume</title>
+<style>
+  @page { size: A4; margin: 0.42in 0.5in 0.4in 0.5in; }
+  * { box-sizing: border-box; }
+  body { font-family: "Cambria", "Times New Roman", serif; font-size: 9.9pt; line-height: 1.2; color: #000; margin: 0; }
+  a { color: #000; text-decoration: none; }
+  header { text-align: center; margin-bottom: 4pt; }
+  h1 { font-variant: small-caps; font-weight: normal; font-size: 24pt; letter-spacing: 0.5pt; margin: 0 0 2pt; }
+  .contact { font-size: 9.6pt; }
+  .links { font-weight: bold; font-size: 9.8pt; margin-top: 1pt; }
+  .links a + a::before { content: " | "; font-weight: bold; }
+  h2 { font-variant: small-caps; font-weight: normal; font-size: 11.5pt; border-bottom: 0.8pt solid #000; margin: 6pt 0 2.5pt; padding-bottom: 0.5pt; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
+  .entry { margin: 0 0 3.5pt 10pt; }
+  .sub { font-style: italic; }
+  .role { margin-top: 2pt; }
+  ul { margin: 1pt 0 0 0; padding-left: 16pt; }
+  li { margin: 0 0 0.8pt; }
+  .tech { font-style: italic; white-space: nowrap; }
+  .skills { margin-left: 10pt; display: grid; grid-template-columns: 110pt 1fr; row-gap: 0.8pt; }
+  .skills div:nth-child(odd) { font-weight: bold; }
+  .plain { margin: 0 0 0 10pt; padding-left: 16pt; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Omkar Naganasura</h1>
+  <div class="contact">omsn529@gmail.com | +91 8623072529 | Bengaluru, Karnataka</div>
+  <div class="links">
+    <a href="https://github.com/omsn2">GitHub</a><a href="https://leetcode.com/u/omsn529/">LeetCode</a><a href="https://www.linkedin.com/in/omkarsn/">LinkedIn</a><a href="https://omsn2.github.io/portfolio">Portfolio</a>
+  </div>
+</header>
+
+<h2>Education</h2>
+<div class="entry">
+  <div class="row"><b>M S Ramaiah Institute of Technology</b><span>Bengaluru, India</span></div>
+  <div class="row sub"><span>B.E. in Computer Science &nbsp;·&nbsp; CGPA: 8.22/10</span><span>July 2021 – May 2025</span></div>
+</div>
+
+<h2>Experience</h2>
+<div class="entry">
+  <div class="row"><b>digital blanket</b><span>Bengaluru, India</span></div>
+  <div class="sub">IoT and AI SaaS platform for smart buildings and industrial facilities</div>
+  <div class="row role"><b>Software Engineer 1</b><span class="sub">Oct 2025 – Present · Remote</span></div>
+  <ul>
+    <li>Work across all modules, frontend (React, AngularJS) and backend (Java, Node.js); built JWT auth and SSO</li>
+    <li>Architected a configuration-driven API gateway in Node.js/Express using the adapter pattern, enabling backend service integration via JSON configs and reducing integration time by 80%</li>
+    <li>Developed a multi-step orchestration engine in Node.js with sequential API workflows, in-memory caching and dynamic payload construction, improving pipeline efficiency by 65%</li>
+    <li>Delivered an enterprise reporting solution replacing legacy systems with an Apache Superset self-service BI platform configured for 50+ concurrent users</li>
+  </ul>
+  <div class="row role"><b>Software Engineer Intern</b><span class="sub">Apr 2025 – Sep 2025 · Hybrid</span></div>
+  <ul>
+    <li>Built a containerized change-data-capture (CDC) pipeline with Debezium and Kafka on Docker, processing 100K+ events/hour for 500+ users with 99.5% uptime</li>
+    <li>Deployed Debezium connectors for MySQL, PostgreSQL and MongoDB with 99.9% reliability, reducing data latency from 24 hours to 5 seconds</li>
+    <li>Set up Kafka, Debezium Connect and Zookeeper with Docker Compose for rapid deployment, horizontal scaling and environment consistency; automated builds and deployments with Azure DevOps Server</li>
+  </ul>
+</div>
+
+<h2>Open Source</h2>
+<div class="entry">
+  <div class="row"><b><a href="https://github.com/apache/superset/pulls?q=is%3Apr+author%3Aomsn2+is%3Amerged">Apache Superset</a></b><span class="tech">TypeScript, React, Apache ECharts</span></div>
+  <ul>
+    <li><a href="https://github.com/apache/superset/pull/43108"><b>Merged PR #43108</b></a> (Dec 2026): persisted dashboard native-filter state to localStorage so filters survive navigation</li>
+    <li><a href="https://github.com/apache/superset/pull/44147"><b>Merged PR #44147</b></a> (Nov 2026): added label max-width and truncate/break controls for pie charts, fixed legend clipping and added smart tooltips for truncated names</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+<div class="entry">
+  <div class="row"><b><a href="https://github.com/yudh-is-sthir/Arthacharya-AI">Arthacharya AI</a> – Google Agentic AI Hackathon Finalist</b><span class="tech">n8n, Go, MCP, LLMs, Firebase</span></div>
+  <ul>
+    <li>Agentic AI financial advisor that analyzes finances in real time, detects emergency-fund shortfalls early, recommends actions with confidence scores and executes user-approved actions</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><b><a href="https://github.com/omsn2/deepfake-and-phishing-detection-using-VLM-and-Blockchain">Deepfake and Phishing Detection using VLMs and Blockchain</a></b><span class="tech">Python, FastAPI, React, MongoDB</span></div>
+  <ul>
+    <li>Multimodal detection across text, image and audio using BERT, ViT and Wav2Vec2 models</li>
+    <li>FastAPI + MongoDB backend with JWT role-based access and a real-time React dashboard with alerts</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><b><a href="https://github.com/omsn2/Langchain_Q-A_tool_using_PDF_URL">LangChain Q&amp;A Tool for PDFs and URLs</a> – IEEE paper</b><span class="tech">Python, LangChain, LLMs, FAISS, Dash</span></div>
+  <ul>
+    <li>Question answering over PDFs and web pages with named-entity recognition, sentiment analysis, summarization, translation into 10 languages and text-to-speech</li>
+  </ul>
+</div>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <div>Languages:</div><div>Java, JavaScript, TypeScript, Python, C/C++, HTML/CSS</div>
+  <div>Frameworks:</div><div>Spring Boot, Node.js/Express, React, AngularJS, FastAPI, Django, LangChain</div>
+  <div>Data &amp; Streaming:</div><div>Apache Kafka, Debezium (CDC), Apache Superset</div>
+  <div>Databases:</div><div>MySQL, PostgreSQL, MongoDB, SQLite</div>
+  <div>Tools / Platforms:</div><div>Docker, Docker Compose, Kubernetes, Azure, Azure DevOps, Git</div>
+</div>
+
+<h2>Publications</h2>
+<ul class="plain">
+  <li><i>Enhancing Q&amp;A Systems with Multilingual Text Conversion and Speech Integration: Harnessing the Power of LangChain and Large Language Models</i>, IEEE, Jan 2025</li>
+</ul>
+
+<h2>Certifications &amp; Awards</h2>
+<ul class="plain">
+  <li><b>Google Agentic AI Hackathon Finalist</b> (Arthacharya AI)</li>
+  <li>Azure AI Fundamentals (AI-900) Course – KodeKloud &nbsp;·&nbsp; Docker Training Course for the Absolute Beginner – KodeKloud</li>
+  <li>Data Analytics Job Simulation – Deloitte (Forage)</li>
+</ul>
+</body>
+</html>
