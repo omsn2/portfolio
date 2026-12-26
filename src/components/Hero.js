@@ -34,17 +34,20 @@ const LeftContent = styled.div`
   justify-content: center;
 
   img {
-    width: 48%;
-    max-width: 250px;
-    border-radius: 20px;
-    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 4px solid rgba(0, 255, 159, 0.6);
+    box-shadow: 0 0 0 8px rgba(0, 217, 255, 0.12), 0 0 40px rgba(0, 255, 159, 0.35);
     margin-bottom: 1rem;
   }
 
   @media (max-width: 768px) {
     img {
-      width: 48%;
-      max-width: 200px;
+      width: 180px;
+      height: 180px;
     }
   }
 `;
@@ -217,7 +220,7 @@ const Hero = () => {
       <MatrixBackground />
       <HeroContainer id="hero">
         <LeftContent>
-          <img src={`${process.env.PUBLIC_URL}/assets/image.png`} alt="Phone with creative digital design" />
+          <img src={`${process.env.PUBLIC_URL}/assets/profile.jpg`} alt="Omkar S N" />
           <LuffyQuote>
             "{hero.subQuote}"
           </LuffyQuote>
