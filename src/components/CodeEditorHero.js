@@ -187,7 +187,7 @@ const CodeEditorHero = () => {
 <span class="keyword">const</span> <span class="variable">developer</span> = {
   <span class="variable">name</span>: <span class="string">"Omkar Nagansur"</span>,
   <span class="variable">role</span>: <span class="string">"Software Engineer I"</span>,
-  <span class="variable">company</span>: <span class="string">"Digital Blanket"</span>,
+  <span class="variable">company</span>: <span class="string">"digital blanket"</span>,
   <span class="variable">location</span>: <span class="string">"Bangalore, India"</span>,
   
   <span class="variable">expertise</span>: [
@@ -202,6 +202,8 @@ const CodeEditorHero = () => {
     <span class="variable">scale</span>: <span class="string">"100K+ events/hour"</span>,
     <span class="variable">impact</span>: <span class="string">"Reduced latency from 24hrs to 5s"</span>
   },
+
+  <span class="variable">openSource</span>: <span class="string">"Apache Superset contributor (2 merged PRs)"</span>,
   
   <span class="function">getMotivation</span>: () => {
     <span class="keyword">return</span> <span class="string">"As Long As I Live, There Are Infinite Chances! 🚀"</span>;

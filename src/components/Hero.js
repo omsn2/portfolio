@@ -228,7 +228,7 @@ const Hero = () => {
             {hero.description}
           </Subtitle>
           <ButtonGroup>
-            <ResumeButton href={hero.resumeUrl} target="_blank" whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+            <ResumeButton href={`${process.env.PUBLIC_URL}${hero.resumeUrl}`} target="_blank" whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
               <FaDownload /> Download Resume
             </ResumeButton>
           </ButtonGroup>

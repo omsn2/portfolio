@@ -52,6 +52,47 @@ const ProjectImage = styled.img`
   margin-bottom: 1rem;
 `;
 
+const ProjectBanner = styled.div`
+  height: 120px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1rem;
+  background: linear-gradient(135deg, rgba(0, 255, 159, 0.18), rgba(0, 217, 255, 0.12) 60%, rgba(255, 0, 110, 0.12));
+  border: 1px solid rgba(0, 255, 159, 0.15);
+  font-family: 'Fira Code', monospace;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #00ff9f;
+  letter-spacing: 2px;
+  text-shadow: 0 0 20px rgba(0, 255, 159, 0.4);
+`;
+
+const Badge = styled.span`
+  display: inline-block;
+  align-self: flex-start;
+  background: rgba(255, 0, 110, 0.12);
+  color: #ff6fa8;
+  border: 1px solid rgba(255, 0, 110, 0.35);
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  font-family: 'Fira Code', monospace;
+  margin-bottom: 0.5rem;
+`;
+
+const initials = (title) =>
+  title
+    .replace(/^Open Source:\s*/, '')
+    .split(/\s+/)
+    .filter((w) => /^[A-Za-z]/.test(w))
+    .slice(0, 2)
+    .map((w) => w[0].toUpperCase())
+    .join('');
+
 const ProjectTitle = styled.h3`
   font-size: 1.5rem;
   color: #00d9ff;
@@ -118,10 +159,15 @@ const Projects = () => {
       <ProjectGrid>
         {projects.map((project, index) => (
           <ProjectItem key={index} {...fadeInUp} {...hoverEffect}>
-            <ProjectImage 
-              src={`${process.env.PUBLIC_URL}${project.image}`} 
-              alt={project.title} 
-            />
+            {project.image ? (
+              <ProjectImage
+                src={`${process.env.PUBLIC_URL}${project.image}`}
+                alt={project.title}
+              />
+            ) : (
+              <ProjectBanner aria-hidden="true">{initials(project.title)}</ProjectBanner>
+            )}
+            {project.badge && <Badge>{project.badge}</Badge>}
             <ProjectTitle>{project.title}</ProjectTitle>
             <TechStack>
               {project.techStack.map((tech, idx) => (
@@ -132,9 +178,11 @@ const Projects = () => {
               {project.description}
             </ProjectDescription>
             <ButtonGroup>
-              <ProjectButton href={project.link} target="_blank">
-                GitHub
-              </ProjectButton>
+              {(project.links || [{ label: 'GitHub', url: project.link }]).map((l) => (
+                <ProjectButton key={l.url} href={l.url} target="_blank" rel="noopener noreferrer">
+                  {l.label}
+                </ProjectButton>
+              ))}
             </ButtonGroup>
           </ProjectItem>
         ))}

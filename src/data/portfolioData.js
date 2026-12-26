@@ -3,7 +3,8 @@ import {
   SiReact, SiDjango, SiSpringboot, SiLangchain,
   SiDocker, SiKubernetes, SiGit,
   SiMysql, SiMongodb, SiSqlite,
-  SiLeetcode
+  SiLeetcode,
+  SiNodedotjs, SiFastapi, SiApachekafka, SiApachesuperset, SiPostgresql
 } from 'react-icons/si';
 import { FaJava, FaLinkedin, FaGithub, FaSchool, FaUniversity } from 'react-icons/fa';
 import { DiVisualstudio } from 'react-icons/di';
@@ -12,7 +13,7 @@ export const portfolioData = {
   hero: {
     quote: "Where Ideas Come to Life and Creativity Knows No Bounds",
     subQuote: "As Long As I Live, There Are Infinite Chances! - Monkey D. Luffy",
-    description: "At my working space, I don’t just create; I innovate. Step into a world where imagination meets technology, and ideas flourish into extraordinary digital experiences.",
+    description: "Full-stack software engineer at digital blanket, building Kafka + Debezium data pipelines, Node.js and Java microservices, and React/Angular frontends. Apache Superset open-source contributor, IEEE-published, and Google Agentic AI Hackathon finalist.",
     resumeUrl: "/assets/resume/OmkarSDEresume.pdf",
     socialLinks: [
       {
@@ -57,18 +58,28 @@ export const portfolioData = {
   ],
   experience: [
     {
-      role: "Software Engineer I",
-      company: "Digital Blanket",
-      location: "Bengaluru, India",
-      duration: "April 2025 - Present",
+      role: "Software Engineer 1",
+      company: "digital blanket",
+      location: "Bengaluru, India · Remote",
+      duration: "Oct 2025 - Present",
       description: [
-        "Built containerized real-time CDC pipeline using Debezium and Kafka deployed on Docker, processing 100K+ events/hour with Kafka Streams for event routing, supporting 500+ concurrent users with 99.5% uptime",
-        "Orchestrated multi-database CDC infrastructure deploying Debezium connectors for MySQL, PostgreSQL, and MongoDB in Docker containers with 99.9% reliability, reducing data latency from 24 hours to 5 seconds",
-        "Implemented containerized microservices architecture using Docker Compose for Kafka cluster, Debezium Connect, and Zookeeper, enabling rapid deployment, horizontal scaling, and environment consistency",
-        "Delivered enterprise reporting solution replacing legacy systems with Apache Superset self-service BI platform, configured for high-concurrency supporting 50+ users with advanced visualizations",
-        "Architected configuration-driven API gateway using Node.js/Express.js with adapter pattern, enabling dynamic backend service integration via JSON configs, reducing integration time by 80%",
-        "Developed multi-step orchestration engine in Node.js with sequential API workflows, in-memory caching, and dynamic payload construction, improving pipeline efficiency by 65%",
-        "Established monitoring infrastructure with Kafka Connect metrics, health checks, and Superset alerts, reducing MTTR by 70%"
+        "Work on every module of digital blanket's IoT and AI platform for smart buildings and industrial facilities, frontend (React, AngularJS) and backend (Java, Node.js)",
+        "Architected a configuration-driven API gateway in Node.js/Express using the adapter pattern, so new backend services plug in through JSON config, reducing integration time by 80%",
+        "Developed a multi-step orchestration engine in Node.js with sequential API workflows, in-memory caching and dynamic payload construction, improving pipeline efficiency by 65%",
+        "Delivered an enterprise reporting solution replacing legacy systems with an Apache Superset self-service BI platform, configured for 50+ concurrent users",
+        "Implemented JWT authentication and SSO across the platform"
+      ]
+    },
+    {
+      role: "Software Engineer Intern",
+      company: "digital blanket",
+      location: "Karnataka, India · Hybrid",
+      duration: "Apr 2025 - Sep 2025",
+      description: [
+        "Built a containerized change-data-capture (CDC) pipeline with Debezium and Kafka on Docker, processing 100K+ events/hour for 500+ users with 99.5% uptime",
+        "Orchestrated multi-database CDC infrastructure with Debezium connectors for MySQL, PostgreSQL and MongoDB, reducing data latency from 24 hours to 5 seconds",
+        "Set up Kafka, Debezium Connect and Zookeeper with Docker Compose for rapid deployment, horizontal scaling and environment consistency",
+        "Automated builds and deployments with Azure DevOps Server"
       ]
     }
   ],
@@ -81,11 +92,15 @@ export const portfolioData = {
     ],
     frameworks: [
       { name: "React", icon: <SiReact />, desc: "Component-based UI, hooks, state management" },
+      { name: "Node.js", icon: <SiNodedotjs />, desc: "Express APIs, API gateways, orchestration engines" },
+      { name: "FastAPI", icon: <SiFastapi />, desc: "Python REST APIs, JWT auth" },
       { name: "Django", icon: <SiDjango />, desc: "Backend development, REST APIs" },
       { name: "Spring Boot", icon: <SiSpringboot />, desc: "Microservices, REST APIs, Spring Security" },
       { name: "Langchain", icon: <SiLangchain />, desc: "LLMs, Chatbots, Natural Language Processing" }
     ],
     tools: [
+      { name: "Apache Kafka", icon: <SiApachekafka />, desc: "Event streaming, Debezium CDC pipelines" },
+      { name: "Apache Superset", icon: <SiApachesuperset />, desc: "Self-service BI; open-source contributor" },
       { name: "Docker", icon: <SiDocker />, desc: "Containerization, CI/CD integration" },
       { name: "Kubernetes", icon: <SiKubernetes />, desc: "Orchestration, scaling, deployments" },
       { name: "VSCode", icon: <DiVisualstudio />, desc: "Efficient coding with extensions" },
@@ -93,50 +108,61 @@ export const portfolioData = {
     ],
     databases: [
       { name: "MySQL", icon: <SiMysql />, desc: "Relational databases, complex queries" },
+      { name: "PostgreSQL", icon: <SiPostgresql />, desc: "Relational data, CDC source with Debezium" },
       { name: "MongoDB", icon: <SiMongodb />, desc: "NoSQL databases, document models" },
       { name: "SQLite", icon: <SiSqlite />, desc: "Lightweight databases, local storage" }
     ]
   },
   projects: [
     {
+      title: "Open Source: Apache Superset",
+      badge: "2 merged PRs",
+      description: "Merged contributions to Apache Superset, the open-source data visualization platform. Persisted dashboard native-filter state across navigation, and added label truncation controls and smart legend tooltips for pie charts with long names.",
+      links: [
+        { label: "PR #43108", url: "https://github.com/apache/superset/pull/43108" },
+        { label: "PR #44147", url: "https://github.com/apache/superset/pull/44147" }
+      ],
+      techStack: ["TypeScript", "React", "Apache ECharts", "Open Source"]
+    },
+    {
+      title: "Arthacharya AI",
+      badge: "Google Agentic AI Hackathon Finalist",
+      description: "Agentic AI financial advisor that analyzes a user's finances in real time, detects emergency-fund shortfalls before they become a crisis, recommends actions with confidence scores and carries out the ones the user approves.",
+      links: [
+        { label: "GitHub", url: "https://github.com/yudh-is-sthir/Arthacharya-AI" },
+        { label: "Live demo", url: "https://arthacharya-a1303.web.app" }
+      ],
+      techStack: ["Agentic AI", "n8n", "Go", "MCP", "Firebase"]
+    },
+    {
       title: "Deepfake and Phishing Detection using VLMs and Blockchain",
-      description: "Multimodal detection system combining text, image, and audio analysis using BERT, ViT, and Wav2Vec2 models. FastAPI backend with MongoDB, JWT authentication, and real-time React dashboard.",
-      image: "/assets/deepfake.jpg",
-      link: "https://github.com/omsn2",
+      description: "Multimodal detection system combining text, image and audio analysis using BERT, ViT and Wav2Vec2 models. FastAPI backend with MongoDB, JWT authentication and a real-time React dashboard.",
+      links: [{ label: "GitHub", url: "https://github.com/omsn2/deepfake-and-phishing-detection-using-VLM-and-Blockchain" }],
       techStack: ["Python", "React", "VLMs", "FastAPI", "MongoDB", "Blockchain"]
     },
     {
-      title: "Langchain Q&A Tool using LLMs",
-      description: "Advanced text analysis with NLP, NER, sentiment analysis, multilingual support, and text-to-speech.",
-      image: "/assets/langchain2.png",
-      link: "https://github.com/omsn2/Langchain_Q-A_tool_using_PDF_URL",
-      techStack: ["Langchain", "Python", "NLP"]
+      title: "LangChain Q&A Tool for PDFs and URLs",
+      badge: "IEEE paper",
+      description: "Answers questions over PDFs and web pages with LangChain, LLMs and FAISS vector search. Adds named-entity recognition, sentiment analysis, summarization, translation into 10 languages and text-to-speech.",
+      links: [{ label: "GitHub", url: "https://github.com/omsn2/Langchain_Q-A_tool_using_PDF_URL" }],
+      techStack: ["LangChain", "Python", "FAISS", "NLP"]
     },
     {
-      title: "Hospital Management System",
-      description: "Operations management with patient management, appointment scheduling, and Spring Security integration.",
-      image: "/assets/image3.jpg",
-      link: "https://github.com/omsn2/Hospital_management_using_spring_boot",
-      techStack: ["Spring Boot", "Java", "MySQL"]
+      title: "SeatFit",
+      description: "Full-stack seat booking, shift planning and dynamic pricing for study centres, with an admin occupancy dashboard and seat heatmaps.",
+      links: [{ label: "GitHub", url: "https://github.com/omsn2/SeatFit" }],
+      techStack: ["TypeScript", "Full Stack", "Monorepo"]
     },
     {
-      title: "IoT-Based Smart Energy Monitoring",
-      description: "Real-time energy monitoring with sensors, interactive dashboard, and 15% energy waste reduction.",
-      image: "/assets/Iot.webp",
-      link: "https://github.com/omsn2/IoT_Energy_Monitoring",
-      techStack: ["IoT", "React", "Node.js"]
-    },
-    {
-      title: "Gym Management System",
-      description: "Member management, attendance tracking, workout scheduling, and secure payment processing.",
-      image: "/assets/image2.jpg",
-      link: "https://github.com/omsn2/Gym_Management_System",
-      techStack: ["PHP", "MySQL", "HTML/CSS"]
+      title: "Omnis Desktop Search",
+      description: "Lightning-fast, privacy-first desktop file search for Windows.",
+      links: [{ label: "GitHub", url: "https://github.com/omsn2/omnis--Desktop-Search-App" }],
+      techStack: ["Python", "Windows", "Search"]
     }
   ],
   certifications: [
     {
-      title: "Microsoft Certified Azure AI Fundamentals - KodeKloud",
+      title: "Azure AI Fundamentals (AI-900) Course - KodeKloud",
       image: "/assets/certificates/Azure_page-0001.jpg"
     },
     {
@@ -151,7 +177,7 @@ export const portfolioData = {
   awards: [
     {
       title: "Google Agentic AI Hackathon Finalist",
-      description: "Selected as a finalist in Google's prestigious Agentic AI Hackathon, competing among top developers worldwide.",
+      description: "Finalist with Arthacharya AI, an agentic AI financial advisor built with n8n workflows, a Go MCP server, LLMs and Firebase.",
       year: "2025",
       icon: "🏆"
     }
